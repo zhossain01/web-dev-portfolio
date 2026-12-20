@@ -6,3 +6,6 @@ Will post screenshot/video of my web dev projects here from time to time
 
 + A simple quiz app based on ReactJS:
 [Video](https://www.dropbox.com/scl/fi/fw69p6mqs2fi8jknxtlzw/quiz_app.mp4?rlkey=j5j4i5qmqgmenfwly35z1hfhm&st=7y9e22bb&dl=0)
+
++ Tictactoe app based on ReactJS:
+[Video](https://www.dropbox.com/scl/fi/kkixsn19crp83y21bkee5/tictactoe_app.mp4?rlkey=wjrw76p0cjv9mldsvsdpsytve&st=iea4x8fi&dl=0)
